@@ -174,9 +174,9 @@ fun SettingsScreen(
             SettingsItem(text = "オープンソースライセンス") {
                 onNavigateToLicenses()
             }
-            SettingsItem(text = "お問い合わせ（me@m4sak1.me）") {
+            SettingsItem(text = "お問い合わせ（sup@m4sak1.me）") {
                 val intent = Intent(Intent.ACTION_SENDTO).apply {
-                    data = Uri.parse("mailto:me@m4sak1.me")
+                    data = Uri.parse("mailto:sup@m4sak1.me")
                 }
                 context.startActivity(intent)
             }

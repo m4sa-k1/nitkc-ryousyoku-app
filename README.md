@@ -5,7 +5,7 @@
 - [最新APKをダウンロード](https://github.com/m4sa-k1/nitkc-ryousyoku-app/releases/latest)
 - [Web版](https://ryousyoku.m4sak1.me/)：画像・PDFの閲覧
 - [利用規約](https://ryousyoku.m4sak1.me/terms.html) / [しくみ](https://ryousyoku.m4sak1.me/about.html)
-- 運営者：[m4sak1.me](https://m4sak1.me/) / お問い合わせ：<me@m4sak1.me>
+- 運営者：[m4sak1.me](https://m4sak1.me/) / お問い合わせ：<sup@m4sak1.me>
 
 学校・給食業者が提供する公式アプリではありません。献立の変更やアレルギー等については原本・掲示でも確認してください。原本に由来する献立内容・画像・PDFの権利は、学校・給食業者等の権利者に帰属します。
 
